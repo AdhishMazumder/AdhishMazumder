@@ -1,5 +1,5 @@
 
-name: Update Google Scholar Metrics
+name: Update Academic Impact Metrics
 
 on:
   push:
@@ -8,6 +8,8 @@ on:
     paths:
       - "README.md"
       - "update_scholar_metrics.py"
+      - "update_jif_metrics.py"
+      - "journal_metrics.json"
       - ".github/workflows/scholar-metrics.yml"
 
   schedule:
@@ -37,7 +39,18 @@ jobs:
           pip install "bibtexparser==1.4.3" scholarly
 
       - name: Fetch and update Scholar metrics
+        id: scholar
+        continue-on-error: true
         run: python update_scholar_metrics.py
+
+      - name: Report Scholar update status
+        if: steps.scholar.outcome == 'failure'
+        run: |
+          echo "Google Scholar blocked or refused the automated request." >> "$GITHUB_STEP_SUMMARY"
+          echo "Existing citation metrics have been retained." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Calculate and update journal impact metrics
+        run: python update_jif_metrics.py
 
       - name: Commit updated metrics
         run: |
@@ -45,6 +58,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
           git diff --cached --quiet || (
-            git commit -m "Update Google Scholar citation metrics"
+            git commit -m "Update academic impact metrics"
             git push
           )
