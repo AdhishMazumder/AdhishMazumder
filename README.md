@@ -204,15 +204,15 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 <!-- RESEARCHGATE_METRICS_START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/ResearchGate%20Citations-240-123B5D?style=for-the-badge" alt="ResearchGate Citations: 240">
-  <img src="https://img.shields.io/badge/h--index-3-2685C5?style=for-the-badge" alt="h-index: 3">
-  <img src="https://img.shields.io/badge/Research%20Interest%20Score-140.2-9665C5?style=for-the-badge" alt="Research Interest Score: 140.2">
+  <img src="https://img.shields.io/badge/ResearchGate%20Citations-240-123B5D?style=for-the-badge" alt="ResearchGate%20Citations: 240">
+  <img src="https://img.shields.io/badge/h--index-3-2685C5?style=for-the-badge" alt="h--index: 3">
+  <img src="https://img.shields.io/badge/Research%20Interest%20Score-140%2E2-9665C5?style=for-the-badge" alt="Research%20Interest%20Score: 140%2E2">
   <img src="https://img.shields.io/badge/Reads-1558-168B83?style=for-the-badge" alt="Reads: 1558">
   <img src="https://img.shields.io/badge/Recommendations-41-D99A32?style=for-the-badge" alt="Recommendations: 41">
 </p>
 
 <p align="center">
-  <sub>Source: ResearchGate | Snapshot: 10 December 2026</sub>
+  <sub>Source: <a href="https://www.researchgate.net/profile/Adhish-Mazumder-2">ResearchGate</a> | Snapshot: 2026-12-10</sub>
 </p>
 <!-- RESEARCHGATE_METRICS_END -->
 
