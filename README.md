@@ -77,79 +77,60 @@ My research expertise spans molecular and cellular biology, stem cell research, 
 
 ## 🚀 Selected Research and Computational Projects
 
-<!-- PROJECT 01: PPGBioPred -->
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+<h3>💊 PPGBioPred</h3>
 
-<img src="https://img.shields.io/badge/COMPUTATIONAL_BIOLOGY-7C9FE8?style=for-the-badge" alt="Computational Biology">
-
-</div>
-
-<h2>💊 PPGBioPred</h2>
-
-### Machine Learning-Based Bioactivity Prediction
+<strong>Machine Learning-Based Bioactivity Prediction</strong>
 
 PPGBioPred is a computational platform developed to predict the bioactivity of chemical compounds against peroxisome proliferator-activated receptor gamma (PPARγ), a molecular target involved in the negative regulation of Wnt/β-catenin signalling.
 
-**Key Contributions**
-
+**Project Highlights**
 - Machine learning-based compound bioactivity prediction.
 - Computational analysis of molecular representations.
 - Interactive web-based prediction interface.
 
-**Technology and Methods**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square" alt="Machine Learning">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
-
-<p>
+<p align="center">
 <a href="https://github.com/AdhishMazumder/PPGBioPred-v1">
-<img src="https://img.shields.io/badge/GITHUB-View_Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="View Repository">
+<img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="View PPGBioPred repository">
 </a>
+<br>
 <a href="https://doi.org/10.1007/s11030-025-11297-1">
-<img src="https://img.shields.io/badge/PUBLICATION-Molecular_Diversity-087E8B?style=for-the-badge" alt="Molecular Diversity">
+<img src="https://img.shields.io/badge/Publication-Molecular_Diversity-087E8B?style=for-the-badge" alt="Molecular Diversity publication">
 </a>
 </p>
 
-<hr>
+</td>
+<td width="50%" valign="top">
 
-<!-- PROJECT 02: Brain-Derived Extracellular Vesicles -->
+<h3>🧠 Brain-Derived Extracellular Vesicles</h3>
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/NEUROINFORMATICS-9B83D7?style=for-the-badge" alt="Neuroinformatics">
-
-</div>
-
-<h2>🧠 Brain-Derived Extracellular Vesicles</h2>
-
-### Bibliometric Analysis of Global Research Trends
+<strong>Bibliometric Analysis of Global Research Trends</strong>
 
 A multi-database bibliometric investigation exploring the development of brain-derived extracellular vesicle research using bibliographic records from PubMed, Scopus and Web of Science.
 
-**Key Contributions**
-
+**Project Highlights**
 - Multi-database literature integration and standardisation.
 - Publication trends and geographic research mapping.
 - Author, institutional and international collaboration networks.
 - Keyword co-occurrence and thematic analysis.
 - Research hotspot identification and community detection.
 
-**Technology and Methods**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Bibliometric_Analysis-9B83D7?style=flat-square" alt="Bibliometric Analysis">
-<img src="https://img.shields.io/badge/Data_Visualisation-168B83?style=flat-square" alt="Data Visualisation">
-
-<p>
+<p align="center">
 <a href="https://github.com/AdhishMazumder/PGI-RV-02">
-<img src="https://img.shields.io/badge/GITHUB-View_Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="View Repository">
+<img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="View bibliometric project repository">
 </a>
+<br>
 <a href="https://doi.org/10.1007/s12021-026-09774-5">
-<img src="https://img.shields.io/badge/PUBLICATION-Neuroinformatics-087E8B?style=for-the-badge" alt="Neuroinformatics">
+<img src="https://img.shields.io/badge/Publication-Neuroinformatics-087E8B?style=for-the-badge" alt="Neuroinformatics publication">
 </a>
 </p>
+
+</td>
+</tr>
+</table>
 
 ---
 
