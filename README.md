@@ -234,7 +234,6 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ---
 
-
 ## 📚 Publications
 ###### **Author highlighting:** My name is shown in **bold**.
 
