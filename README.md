@@ -117,8 +117,12 @@ A multi-database bibliometric investigation exploring the development of brain-d
 - Network visualisation and community detection.
 
 <p align="center">
-  [![GitHub Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/AdhishMazumder/PGI-RV-02)
-  [![Neuroinformatics Publication](https://img.shields.io/badge/Publication-Neuroinformatics-087E8B?style=for-the-badge)](https://doi.org/10.1007/s12021-026-09774-5)
+  <a href="https://github.com/AdhishMazumder/PGI-RV-02">
+    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+  <a href="https://doi.org/10.1007/s12021-026-09774-5">
+    <img src="https://img.shields.io/badge/Publication-Neuroinformatics-087E8B?style=for-the-badge" alt="Neuroinformatics Publication">
+  </a>
 </p>
 
 ---
