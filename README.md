@@ -162,19 +162,29 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ---
 
-## 📖 Selected Publications
+## 📚 Publications
 
-1. **Mazumder, A. et al. (2026).** Markers and Enrichment Strategies for Brain-Derived Extracellular Vesicles: Current Evidence, Limitations and Future Directions. *Neuromolecular Medicine*. [DOI](https://doi.org/10.1007/s12017-026-08950-9)
+## 📚 Publications
 
-2. **Dey, S., Mazumder, A. & Mitra, P. (2026).** Blood-based biomarker discovery through integrative transcriptomic and miRNA network analyses in schizophrenia, major depressive disorder, and bipolar disorder. *Computational Biology and Chemistry*. [DOI](https://doi.org/10.1016/j.compbiolchem.2026.109210)
+1. **Mazumder, A.**, Dey, S., Gupta, S. & Mitra, P. (2026). Markers and Enrichment Strategies for Brain-Derived Extracellular Vesicles: Current Evidence, Limitations and Future Directions. *Neuromolecular Medicine, 28*, 53. [DOI](https://doi.org/10.1007/s12017-026-08950-9)
 
-3. **Mazumder, A., Dey, S. & Mitra, P. (2026).** Global Research Trends, Hotspots and Collaborative Networks in Brain-Derived Extracellular Vesicles: A Multi-Database Bibliometric Analysis. *Neuroinformatics*. [DOI](https://doi.org/10.1007/s12021-026-09774-5)
+2. Dey, S., **Mazumder, A.** & Mitra, P. (2026). Blood-based biomarker discovery through integrative transcriptomic and miRNA network analyses in schizophrenia, major depressive disorder, and bipolar disorder. *Computational Biology and Chemistry, 124*(Pt 2), 109210. [DOI](https://doi.org/10.1016/j.compbiolchem.2026.109210)
 
-4. **Adhish, M. & Manjubala, I. (2025).** Exploring capsaicin as a multi-target agent for osteoporosis through computational insights. *In Silico Pharmacology*. [DOI](https://doi.org/10.1007/s40203-025-00400-x)
+3. **Mazumder, A.**, Dey, S. & Mitra, P. (2026). Global Research Trends, Hotspots and Collaborative Networks in Brain-Derived Extracellular Vesicles: A Multi-Database Bibliometric Analysis. *Neuroinformatics, 24*, 15. [DOI](https://doi.org/10.1007/s12021-026-09774-5)
 
-5. **Adhish, M. & Manjubala, I. (2025).** PPGBioPred: A webserver for predicting the bioactivity of compounds against PPARγ involved in the negative regulation of the Wnt/β-catenin signaling pathway. *Molecular Diversity*. [DOI](https://doi.org/10.1007/s11030-025-11297-1)
+4. **Adhish, M.** & Manjubala, I. (2025). Exploring capsaicin as a multi-target agent for osteoporosis through computational insights. *In Silico Pharmacology, 13*(2), 112. [DOI](https://doi.org/10.1007/s40203-025-00400-x)
 
-6. **Adhish, M. & Manjubala, I. (2024).** Integrative in-silico and in-vitro analysis of taurine and vitamin B12 in modulating PPARγ and Wnt signaling in hyperhomocysteinemia-induced osteoporosis. *Biology Direct*. [DOI](https://doi.org/10.1186/s13062-024-00581-z)
+5. **Adhish, M.** & Manjubala, I. (2025). PPGBioPred: A webserver for predicting the bioactivity of compounds against PPARγ involved in the negative regulation of the Wnt/β-catenin signaling pathway. *Molecular Diversity*. [DOI](https://doi.org/10.1007/s11030-025-11297-1)
+
+6. Sanjeev, K., Guruprasad, M., Vikram, R., Priyadarshini, S., **Mazumder, A.**, Inderchand, M. (2024). Uterine Biosynthesis through Tissue Engineering: An Overview of Current Methods and Status. *Current Pharmaceutical Biotechnology, 26*(2), 208–221. [DOI](https://doi.org/10.2174/0113892010316780240807104149)
+
+7. **Adhish, M.** & Manjubala, I. (2024). Integrative in-silico and in-vitro analysis of taurine and vitamin B12 in modulating PPARγ and Wnt signaling in hyperhomocysteinemia-induced osteoporosis. *Biology Direct, 19*(1), 141. [DOI](https://doi.org/10.1186/s13062-024-00581-z)
+
+8. **Adhish, M.** & Manjubala, I. (2024). Probing the effects of single point mutations in the GKWWRPS motif on the PNAIG motif within Loop 2 of sclerostin (SOST) using in-silico techniques. *Computational Biology and Chemistry, 112*, 108173. [DOI](https://doi.org/10.1016/j.compbiolchem.2024.108173)
+
+9. **Adhish, M.** & Manjubala, I. (2023). An in-silico approach to the potential modulatory effect of taurine on sclerostin (SOST) and its probable role during osteoporosis. *Journal of Biomolecular Structure and Dynamics, 42*(17), 9002–9017. [DOI](https://doi.org/10.1080/07391102.2023.2249103)
+
+10. **Adhish, M.** & Manjubala, I. (2023). Effectiveness of zebrafish models in understanding human diseases: A review of models. *Heliyon, 9*(3), e14557. [DOI](https://doi.org/10.1016/j.heliyon.2023.04.14557)
 
 ---
 
