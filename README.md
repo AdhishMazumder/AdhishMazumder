@@ -175,35 +175,24 @@ A multi-database bibliometric investigation exploring the development of brain-d
   <img src="https://img.shields.io/badge/Bibliometric%20Studies-1-D99A32?style=for-the-badge" alt="Bibliometric Studies">
 </p>
 
+
 ### 📈 Annual Publication Trend
 
-<table width="100%">
-  <tr>
-    <th align="center">Year</th>
-    <th align="center">Publications</th>
-    <th width="60%">Output</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2023-87909B?style=flat-square" alt="2023"></td>
-    <td align="center">2</td>
-    <td>🟦🟦</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2024-9665C5?style=flat-square" alt="2024"></td>
-    <td align="center">3</td>
-    <td>🟪🟪🟪</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2025-168B83?style=flat-square" alt="2025"></td>
-    <td align="center">2</td>
-    <td>🟩🟩</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/2026-2685C5?style=flat-square" alt="2026"></td>
-    <td align="center">3</td>
-    <td>🟦🟦🟦</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/2023-2%20Publications-87909B?style=for-the-badge" alt="2023: 2 publications">
+  <img src="https://img.shields.io/badge/2024-3%20Publications-9665C5?style=for-the-badge" alt="2024: 3 publications">
+  <img src="https://img.shields.io/badge/2025-2%20Publications-168B83?style=for-the-badge" alt="2025: 2 publications">
+  <img src="https://img.shields.io/badge/2026-3%20Publications-2685C5?style=for-the-badge" alt="2026: 3 publications">
+</p>
+
+<p align="center">
+  <b>2023</b> ━━━━━ <b>2024</b> ━━━━━ <b>2025</b> ━━━━━ <b>2026</b>
+</p>
+
+<p align="center">
+  <sub>10 publications across four consecutive publication years</sub>
+</p>
+
 
 ### 🎓 Citation Metrics
 
@@ -234,10 +223,8 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ---
 
-## 📚 Publications
+## 📚 Publication Records
 ###### **Author highlighting:** My name is shown in **bold**.
-
----
 
 ### 🧠 Neuropsychiatry & Extracellular Vesicles
 
