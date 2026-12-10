@@ -77,17 +77,25 @@ My research expertise spans molecular and cellular biology, stem cell research, 
 
 ## 🚀 Selected Research and Computational Projects
 
-### 💊 PPGBioPred
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**A webserver for predicting the bioactivity of compounds against PPARγ**
+<h3>💊 PPGBioPred</h3>
 
-PPGBioPred is a computational platform developed for predicting the bioactivity of chemical compounds against peroxisome proliferator-activated receptor gamma (PPARγ), a molecular target involved in the negative regulation of Wnt/β-catenin signalling.
+<p><strong>Machine Learning-Based Bioactivity Prediction</strong></p>
 
-**Project highlights**
+<p align="justify">
+PPGBioPred is a computational platform developed to predict the bioactivity of chemical compounds against peroxisome proliferator-activated receptor gamma (PPARγ), a molecular target involved in the negative regulation of Wnt/β-catenin signalling.
+</p>
 
-- Machine learning-based compound bioactivity prediction.
-- Computational analysis of molecular representations.
-- Interactive web-based prediction interface.
+<p><strong>Project Highlights</strong></p>
+
+<ul>
+  <li>Machine learning-based compound bioactivity prediction.</li>
+  <li>Computational analysis of molecular representations.</li>
+  <li>Interactive web-based prediction interface.</li>
+</ul>
 
 <p align="center">
   <a href="https://github.com/AdhishMazumder/PPGBioPred-v1">
@@ -98,19 +106,26 @@ PPGBioPred is a computational platform developed for predicting the bioactivity 
   </a>
 </p>
 
-### 🧠 Brain-Derived Extracellular Vesicles: Bibliometric Analysis
+</td>
+<td width="50%" valign="top">
 
-**Global research trends, hotspots and collaborative networks**
+<h3>🧠 Brain-Derived Extracellular Vesicles</h3>
 
+<p><strong>Bibliometric Analysis of Global Research Trends</strong></p>
+
+<p align="justify">
 A multi-database bibliometric investigation exploring the development of brain-derived extracellular vesicle research using bibliographic records from PubMed, Scopus and Web of Science.
+</p>
 
-**Project highlights**
+<p><strong>Project Highlights</strong></p>
 
-- Multi-database literature integration and standardisation.
-- Publication trends and geographic research mapping.
-- Author, institutional and international collaboration networks.
-- Keyword co-occurrence, thematic analysis and research hotspot identification.
-- Network visualisation and community detection.
+<ul>
+  <li>Multi-database literature integration and standardisation.</li>
+  <li>Publication trends and geographic research mapping.</li>
+  <li>Author, institutional and international collaboration networks.</li>
+  <li>Keyword co-occurrence and thematic analysis.</li>
+  <li>Research hotspot identification and community detection.</li>
+</ul>
 
 <p align="center">
   <a href="https://github.com/AdhishMazumder/PGI-RV-02">
@@ -120,6 +135,10 @@ A multi-database bibliometric investigation exploring the development of brain-d
     <img src="https://img.shields.io/badge/Publication-Neuroinformatics-087E8B?style=for-the-badge" alt="Neuroinformatics Publication">
   </a>
 </p>
+
+</td>
+</tr>
+</table>
 
 ---
 
