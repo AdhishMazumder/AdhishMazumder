@@ -324,6 +324,7 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ---
 
+
 ## 🌐 Academic and Professional Connections
 
 <p align="center">
@@ -339,7 +340,10 @@ A multi-database bibliometric investigation exploring the development of brain-d
   <a href="ORCID_URL">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID">
   </a>
-  <a href="RESEARCHGATE_URL">
+  <a href="https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar">
+  </a>
+  <a href="https://www.researchgate.net/profile/Adhish-Mazumder-2">
     <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate">
   </a>
   <a href="mailto:adhish.mazumder@gmail.com">
