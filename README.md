@@ -234,6 +234,9 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ---
 
+
+## 📚 Publications
+
 ### 🏷️ Publication Categories
 
 <p>
@@ -248,157 +251,93 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ### 🧠 Neuropsychiatry & Extracellular Vesicles
 
-**01. Markers and Enrichment Strategies for Brain-Derived Extracellular Vesicles: Current Evidence, Limitations and Future Directions**
+**1.** **Mazumder, A.**, Dey, S., Gupta, S. & Mitra, P. (2026). Markers and Enrichment Strategies for Brain-Derived Extracellular Vesicles: Current Evidence, Limitations and Future Directions. *Neuromolecular Medicine, 28*, 53.
 
 <p>
   <img src="https://img.shields.io/badge/2026-2685C5?style=flat-square" alt="2026">
   <img src="https://img.shields.io/badge/Review%20Article-9665C5?style=flat-square" alt="Review Article">
+  <a href="https://doi.org/10.1007/s12017-026-08950-9"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
 
-**Mazumder, A.**, Dey, S., Gupta, S. & Mitra, P. (2026).
-
-*Neuromolecular Medicine, 28*, 53.
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.1007/s12017-026-08950-9)
-
----
-
-**02. Blood-based biomarker discovery through integrative transcriptomic and miRNA network analyses in schizophrenia, major depressive disorder, and bipolar disorder**
+**2.** Dey, S., **Mazumder, A.** & Mitra, P. (2026). Blood-based biomarker discovery through integrative transcriptomic and miRNA network analyses in schizophrenia, major depressive disorder, and bipolar disorder. *Computational Biology and Chemistry, 124*(Pt 2), 109210.
 
 <p>
   <img src="https://img.shields.io/badge/2026-2685C5?style=flat-square" alt="2026">
   <img src="https://img.shields.io/badge/Research%20Article-2685C5?style=flat-square" alt="Research Article">
+  <a href="https://doi.org/10.1016/j.compbiolchem.2026.109210"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
 
-Dey, S., **Mazumder, A.** & Mitra, P. (2026).
-
-*Computational Biology and Chemistry, 124*(Pt 2), 109210.
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.1016/j.compbiolchem.2026.109210)
-
----
-
-**03. Global Research Trends, Hotspots and Collaborative Networks in Brain-Derived Extracellular Vesicles: A Multi-Database Bibliometric Analysis**
+**3.** **Mazumder, A.**, Dey, S. & Mitra, P. (2026). Global Research Trends, Hotspots and Collaborative Networks in Brain-Derived Extracellular Vesicles: A Multi-Database Bibliometric Analysis. *Neuroinformatics, 24*, 15.
 
 <p>
   <img src="https://img.shields.io/badge/2026-2685C5?style=flat-square" alt="2026">
   <img src="https://img.shields.io/badge/Bibliometric%20Study-D99A32?style=flat-square" alt="Bibliometric Study">
+  <a href="https://doi.org/10.1007/s12021-026-09774-5"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
-
-**Mazumder, A.**, Dey, S. & Mitra, P. (2026).
-
-*Neuroinformatics, 24*, 15.
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.1007/s12021-026-09774-5)
 
 ---
 
 ### 🦴 Bone Biology & Molecular Pharmacology
 
-**04. Exploring capsaicin as a multi-target agent for osteoporosis through computational insights**
+**4.** **Adhish, M.** & Manjubala, I. (2025). Exploring capsaicin as a multi-target agent for osteoporosis through computational insights. *In Silico Pharmacology, 13*(2), 112.
 
 <p>
   <img src="https://img.shields.io/badge/2025-168B83?style=flat-square" alt="2025">
   <img src="https://img.shields.io/badge/Research%20Article-2685C5?style=flat-square" alt="Research Article">
+  <a href="https://doi.org/10.1007/s40203-025-00400-x"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
 
-**Adhish, M.** & Manjubala, I. (2025).
-
-*In Silico Pharmacology, 13*(2), 112.
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.1007/s40203-025-00400-x)
-
----
-
-**05. PPGBioPred: A webserver for predicting the bioactivity of compounds against PPARγ involved in the negative regulation of the Wnt/β-catenin signaling pathway**
+**5.** **Adhish, M.** & Manjubala, I. (2025). PPGBioPred: A webserver for predicting the bioactivity of compounds against PPARγ involved in the negative regulation of the Wnt/β-catenin signaling pathway. *Molecular Diversity*. Early Access.
 
 <p>
   <img src="https://img.shields.io/badge/2025-168B83?style=flat-square" alt="2025">
   <img src="https://img.shields.io/badge/Research%20Article-2685C5?style=flat-square" alt="Research Article">
+  <a href="https://doi.org/10.1007/s11030-025-11297-1"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
 
-**Adhish, M.** & Manjubala, I. (2025).
-
-*Molecular Diversity.*
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.1007/s11030-025-11297-1)
-
----
-
-**06. Uterine Biosynthesis through Tissue Engineering: An Overview of Current Methods and Status**
+**6.** Sanjeev, K., Guruprasad, M., Vikram, R., Priyadarshini, S., **Mazumder, A.** & Inderchand, M. (2024). Uterine Biosynthesis through Tissue Engineering: An Overview of Current Methods and Status. *Current Pharmaceutical Biotechnology, 26*(2), 208–221.
 
 <p>
   <img src="https://img.shields.io/badge/2024-9665C5?style=flat-square" alt="2024">
   <img src="https://img.shields.io/badge/Review%20Article-9665C5?style=flat-square" alt="Review Article">
+  <a href="https://doi.org/10.2174/0113892010316780240807104149"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
 
-Sanjeev, K., Guruprasad, M., Vikram, R., Priyadarshini, S., **Mazumder, A.**, Inderchand, M. (2024).
-
-*Current Pharmaceutical Biotechnology, 26*(2), 208–221.
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.2174/0113892010316780240807104149)
-
----
-
-**07. Integrative in-silico and in-vitro analysis of taurine and vitamin B12 in modulating PPARγ and Wnt signaling in hyperhomocysteinemia-induced osteoporosis**
+**7.** **Adhish, M.** & Manjubala, I. (2024). Integrative in-silico and in-vitro analysis of taurine and vitamin B12 in modulating PPARγ and Wnt signaling in hyperhomocysteinemia-induced osteoporosis. *Biology Direct, 19*(1), 141.
 
 <p>
   <img src="https://img.shields.io/badge/2024-9665C5?style=flat-square" alt="2024">
   <img src="https://img.shields.io/badge/Research%20Article-2685C5?style=flat-square" alt="Research Article">
+  <a href="https://doi.org/10.1186/s13062-024-00581-z"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
 
-**Adhish, M.** & Manjubala, I. (2024).
-
-*Biology Direct, 19*(1), 141.
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.1186/s13062-024-00581-z)
-
----
-
-**08. Probing the effects of single point mutations in the GKWWRPS motif on the PNAIG motif within Loop 2 of sclerostin (SOST) using in-silico techniques**
+**8.** **Adhish, M.** & Manjubala, I. (2024). Probing the effects of single point mutations in the GKWWRPS motif on the PNAIG motif within Loop 2 of sclerostin (SOST) using in-silico techniques. *Computational Biology and Chemistry, 112*, 108173.
 
 <p>
   <img src="https://img.shields.io/badge/2024-9665C5?style=flat-square" alt="2024">
   <img src="https://img.shields.io/badge/Research%20Article-2685C5?style=flat-square" alt="Research Article">
+  <a href="https://doi.org/10.1016/j.compbiolchem.2024.108173"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
-
-**Adhish, M.** & Manjubala, I. (2024).
-
-*Computational Biology and Chemistry, 112*, 108173.
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.1016/j.compbiolchem.2024.108173)
 
 ---
 
 ### 🧬 Molecular Biology & Disease Models
 
-**09. An in-silico approach to the potential modulatory effect of taurine on sclerostin (SOST) and its probable role during osteoporosis**
+**9.** **Adhish, M.** & Manjubala, I. (2023). An in-silico approach to the potential modulatory effect of taurine on sclerostin (SOST) and its probable role during osteoporosis. *Journal of Biomolecular Structure and Dynamics, 42*(17), 9002–9017.
 
 <p>
   <img src="https://img.shields.io/badge/2023-87909B?style=flat-square" alt="2023">
   <img src="https://img.shields.io/badge/Research%20Article-2685C5?style=flat-square" alt="Research Article">
+  <a href="https://doi.org/10.1080/07391102.2023.2249103"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
 
-**Adhish, M.** & Manjubala, I. (2023).
-
-*Journal of Biomolecular Structure and Dynamics, 42*(17), 9002–9017.
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.1080/07391102.2023.2249103)
-
----
-
-**10. Effectiveness of zebrafish models in understanding human diseases: A review of models**
+**10.** **Adhish, M.** & Manjubala, I. (2023). Effectiveness of zebrafish models in understanding human diseases: A review of models. *Heliyon, 9*(3), e14557.
 
 <p>
   <img src="https://img.shields.io/badge/2023-87909B?style=flat-square" alt="2023">
   <img src="https://img.shields.io/badge/Review%20Article-9665C5?style=flat-square" alt="Review Article">
+  <a href="https://doi.org/10.1016/j.heliyon.2023.04.14557"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
-
-**Adhish, M.** & Manjubala, I. (2023).
-
-*Heliyon, 9*(3), e14557.
-
-[![DOI](https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square)](https://doi.org/10.1016/j.heliyon.2023.04.14557)
 
 ---
 
