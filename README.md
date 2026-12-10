@@ -214,6 +214,21 @@ A multi-database bibliometric investigation exploring the development of brain-d
 </p>
 <!-- SCHOLAR_METRICS_END -->
 
+### 📊 Journal Impact Metrics
+
+<!-- JIF_METRICS_START -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Cumulative%20JIF-28.70-123B5D?style=for-the-badge" alt="Cumulative Journal Impact Factor">
+  <img src="https://img.shields.io/badge/Mean%20JIF-3.59-2685C5?style=for-the-badge" alt="Mean Journal Impact Factor">
+  <img src="https://img.shields.io/badge/Verified%20Coverage-8%2F10-168B83?style=for-the-badge" alt="Verified JIF coverage">
+  <img src="https://img.shields.io/badge/JIF%20Edition-2025-9665C5?style=for-the-badge" alt="JIF edition">
+</p>
+
+<p align="center">
+  <sub>Provisional calculation based on 8 of 10 publications with verified JIF values. Latest available JIF edition: 2025.</sub>
+</p>
+<!-- JIF_METRICS_END -->
+
 ## 📚 Publication Records
 ###### **Author highlighting:** My name is shown in **bold**.
 
