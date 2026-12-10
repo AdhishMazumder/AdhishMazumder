@@ -307,12 +307,6 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ---
 
-<p align="center">
-  <sub>🔬 Molecular Biology · 🧠 Neuroscience · 🦴 Bone Biology · 🧬 Computational Biology</sub>
-</p>
-
----
-
 ## 🌐 Academic and Professional Connections
 
 <p align="center">
@@ -340,4 +334,9 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 <p align="center">
   <i>Integrating molecular biology, computational science and data-driven approaches to advance biomedical research.</i>
+</p>
+
+
+<p align="center">
+  <sub>🔬 Molecular Biology · 🧠 Neuroscience · 🦴 Bone Biology · 🧬 Computational Biology</sub>
 </p>
