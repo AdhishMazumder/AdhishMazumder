@@ -331,13 +331,13 @@ A multi-database bibliometric investigation exploring the development of brain-d
   <a href="https://github.com/AdhishMazumder">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/adhishmazumder/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="SCOPUS_URL">
+  <a href="https://www.scopus.com/authid/detail.uri?authorId=58147532800">
     <img src="https://img.shields.io/badge/Scopus-E9711C?style=for-the-badge&logo=elsevier&logoColor=white" alt="Scopus">
   </a>
-  <a href="ORCID_URL">
+  <a href="https://orcid.org/0000-0001-5202-2904">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID">
   </a>
   <a href="https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en">
