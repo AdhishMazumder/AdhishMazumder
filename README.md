@@ -33,45 +33,46 @@ In addition to research, I have contributed to peer-reviewed publications, scien
 ---
 
 ## 🔬 Research Interests
-<table width="100%" style="font-family: Arial, sans-serif; border-collapse: collapse; table-layout: fixed;">
+
+<table width="100%" style="width:100%; table-layout:fixed; border-collapse:collapse;">
   <thead>
     <tr>
-      <th width="35%" align="center" style="padding: 12px; vertical-align: middle;">Research Domain</th>
-      <th width="65%" align="center" style="padding: 12px; vertical-align: middle;">Areas of Interest</th>
+      <th width="50%" align="center">Research Domain</th>
+      <th width="50%" align="center">Areas of Interest</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">🦴 <strong>Bone Biology and Metabolic Disorders</strong></td>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">Osteoporosis, bone remodelling, homocysteine metabolism, skeletal health and therapeutic interventions</td>
+      <td width="50%" style="padding:12px; vertical-align:middle;">🦴 <strong>Bone Biology and Metabolic Disorders</strong></td>
+      <td width="50%" style="padding:12px; vertical-align:middle;">Osteoporosis, bone remodelling, homocysteine metabolism, skeletal health and therapeutic interventions</td>
     </tr>
     <tr>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">🧠 <strong>Neuropsychiatric Research</strong></td>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">Schizophrenia, major depressive disorder, bipolar disorder, molecular neurobiology and disease-associated biomarkers</td>
+      <td style="padding:12px; vertical-align:middle;">🧠 <strong>Neuropsychiatric Research</strong></td>
+      <td style="padding:12px; vertical-align:middle;">Schizophrenia, major depressive disorder, bipolar disorder, molecular neurobiology and disease-associated biomarkers</td>
     </tr>
     <tr>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">🧫 <strong>Extracellular Vesicle Biology</strong></td>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">Brain-derived extracellular vesicles, EV isolation and characterisation, biomarker discovery and multi-omics</td>
+      <td style="padding:12px; vertical-align:middle;">🧫 <strong>Extracellular Vesicle Biology</strong></td>
+      <td style="padding:12px; vertical-align:middle;">Brain-derived extracellular vesicles, EV isolation and characterisation, biomarker discovery and multi-omics</td>
     </tr>
     <tr>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">🧬 <strong>Molecular and Cellular Biology</strong></td>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">Cell signalling, gene regulation, stem cells, cellular mechanisms and disease biology</td>
+      <td style="padding:12px; vertical-align:middle;">🧬 <strong>Molecular and Cellular Biology</strong></td>
+      <td style="padding:12px; vertical-align:middle;">Cell signalling, gene regulation, stem cells, cellular mechanisms and disease biology</td>
     </tr>
     <tr>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">💊 <strong>Molecular Pharmacology and Drug Discovery</strong></td>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">Drug-target interactions, molecular bioactivity, therapeutic target identification and computational drug discovery</td>
+      <td style="padding:12px; vertical-align:middle;">💊 <strong>Molecular Pharmacology and Drug Discovery</strong></td>
+      <td style="padding:12px; vertical-align:middle;">Drug-target interactions, molecular bioactivity, therapeutic target identification and computational drug discovery</td>
     </tr>
     <tr>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">🧩 <strong>Structural and Computational Biology</strong></td>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">Molecular docking, molecular dynamics, homology modelling, protein structure and functional analysis</td>
+      <td style="padding:12px; vertical-align:middle;">🧩 <strong>Structural and Computational Biology</strong></td>
+      <td style="padding:12px; vertical-align:middle;">Molecular docking, molecular dynamics, homology modelling, protein structure and functional analysis</td>
     </tr>
     <tr>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">🤖 <strong>Bioinformatics and Artificial Intelligence</strong></td>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">Transcriptomics, miRNA analysis, machine learning, biological networks and integrative data analysis</td>
+      <td style="padding:12px; vertical-align:middle;">🤖 <strong>Bioinformatics and Artificial Intelligence</strong></td>
+      <td style="padding:12px; vertical-align:middle;">Transcriptomics, miRNA analysis, machine learning, biological networks and integrative data analysis</td>
     </tr>
     <tr>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">📊 <strong>Scientific Research Analytics</strong></td>
-      <td align="justify" style="padding: 12px; vertical-align: middle;">Bibliometrics, research mapping, scientific collaboration networks and research trends</td>
+      <td style="padding:12px; vertical-align:middle;">📊 <strong>Scientific Research Analytics</strong></td>
+      <td style="padding:12px; vertical-align:middle;">Bibliometrics, research mapping, scientific collaboration networks and research trends</td>
     </tr>
   </tbody>
 </table>
