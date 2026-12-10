@@ -83,27 +83,23 @@ My research expertise spans molecular and cellular biology, stem cell research, 
 
 <h3>💊 PPGBioPred</h3>
 
-<p><strong>Machine Learning-Based Bioactivity Prediction</strong></p>
+<strong>Machine Learning-Based Bioactivity Prediction</strong>
 
-<p align="justify">
 PPGBioPred is a computational platform developed to predict the bioactivity of chemical compounds against peroxisome proliferator-activated receptor gamma (PPARγ), a molecular target involved in the negative regulation of Wnt/β-catenin signalling.
-</p>
 
-<p><strong>Project Highlights</strong></p>
-
-<ul>
-  <li>Machine learning-based compound bioactivity prediction.</li>
-  <li>Computational analysis of molecular representations.</li>
-  <li>Interactive web-based prediction interface.</li>
-</ul>
+**Project Highlights**
+- Machine learning-based compound bioactivity prediction.
+- Computational analysis of molecular representations.
+- Interactive web-based prediction interface.
 
 <p align="center">
-  <a href="https://github.com/AdhishMazumder/PPGBioPred-v1">
-    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
-  </a>
-  <a href="https://doi.org/10.1007/s11030-025-11297-1">
-    <img src="https://img.shields.io/badge/Publication-Molecular%20Diversity-087E8B?style=for-the-badge" alt="Molecular Diversity Publication">
-  </a>
+<a href="https://github.com/AdhishMazumder/PPGBioPred-v1">
+<img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="View PPGBioPred repository">
+</a>
+<br>
+<a href="https://doi.org/10.1007/s11030-025-11297-1">
+<img src="https://img.shields.io/badge/Publication-Molecular_Diversity-087E8B?style=for-the-badge" alt="Molecular Diversity publication">
+</a>
 </p>
 
 </td>
@@ -111,29 +107,25 @@ PPGBioPred is a computational platform developed to predict the bioactivity of c
 
 <h3>🧠 Brain-Derived Extracellular Vesicles</h3>
 
-<p><strong>Bibliometric Analysis of Global Research Trends</strong></p>
+<strong>Bibliometric Analysis of Global Research Trends</strong>
 
-<p align="justify">
 A multi-database bibliometric investigation exploring the development of brain-derived extracellular vesicle research using bibliographic records from PubMed, Scopus and Web of Science.
-</p>
 
-<p><strong>Project Highlights</strong></p>
-
-<ul>
-  <li>Multi-database literature integration and standardisation.</li>
-  <li>Publication trends and geographic research mapping.</li>
-  <li>Author, institutional and international collaboration networks.</li>
-  <li>Keyword co-occurrence and thematic analysis.</li>
-  <li>Research hotspot identification and community detection.</li>
-</ul>
+**Project Highlights**
+- Multi-database literature integration and standardisation.
+- Publication trends and geographic research mapping.
+- Author, institutional and international collaboration networks.
+- Keyword co-occurrence and thematic analysis.
+- Research hotspot identification and community detection.
 
 <p align="center">
-  <a href="https://github.com/AdhishMazumder/PGI-RV-02">
-    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
-  </a>
-  <a href="https://doi.org/10.1007/s12021-026-09774-5">
-    <img src="https://img.shields.io/badge/Publication-Neuroinformatics-087E8B?style=for-the-badge" alt="Neuroinformatics Publication">
-  </a>
+<a href="https://github.com/AdhishMazumder/PGI-RV-02">
+<img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="View bibliometric project repository">
+</a>
+<br>
+<a href="https://doi.org/10.1007/s12021-026-09774-5">
+<img src="https://img.shields.io/badge/Publication-Neuroinformatics-087E8B?style=for-the-badge" alt="Neuroinformatics publication">
+</a>
 </p>
 
 </td>
