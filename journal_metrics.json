@@ -1,0 +1,18 @@
+
+{
+  "metric_year": 2025,
+  "last_verified": "2026-12-10",
+  "source": "Latest available Journal Citation Reports and publisher journal metrics",
+  "publications": [
+    {"journal": "Neuromolecular Medicine", "jif": 3.8},
+    {"journal": "Computational Biology and Chemistry", "jif": 3.4},
+    {"journal": "Neuroinformatics", "jif": 2.9},
+    {"journal": "In Silico Pharmacology", "jif": null},
+    {"journal": "Molecular Diversity", "jif": 4.3},
+    {"journal": "Current Pharmaceutical Biotechnology", "jif": 2.9},
+    {"journal": "Biology Direct", "jif": 5.5},
+    {"journal": "Computational Biology and Chemistry", "jif": 3.4},
+    {"journal": "Journal of Biomolecular Structure and Dynamics", "jif": 2.5},
+    {"journal": "Heliyon", "jif": 4.1}
+  ]
+}
