@@ -2,11 +2,13 @@
 
 ### Molecular Biologist | Bioinformatician | Structural Biologist | Computational Biologist
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Research-Bone%20Biology-123B5D?style=for-the-badge](https://img.shields.io/badge/Research-Bone%20Biology-123B5D?style=for-the-badge)" alt="Bone Biology" />
-&#x20; \<img src="[https://img.shields.io/badge/Research-Neuropsychiatry-087E8B?style=for-the-badge](https://img.shields.io/badge/Research-Neuropsychiatry-087E8B?style=for-the-badge)" alt="Neuropsychiatry" />
-&#x20; \<img src="[https://img.shields.io/badge/Expertise-Integrative%20Biology-287271?style=for-the-badge](https://img.shields.io/badge/Expertise-Integrative%20Biology-287271?style=for-the-badge)" alt="Integrative Biology" />
-\</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Research-Bone%20Biology-123B5D?style=for-the-badge" alt="Bone Biology">
+  <img src="https://img.shields.io/badge/Research-Neuropsychiatry-087E8B?style=for-the-badge" alt="Neuropsychiatry">
+  <img src="https://img.shields.io/badge/Expertise-Integrative%20Biology-287271?style=for-the-badge" alt="Integrative Biology">
+</p>
+
 
 ---
 
