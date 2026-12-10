@@ -93,14 +93,14 @@ PPGBioPred is a computational platform developed for predicting the bioactivity 
 - Computational analysis of molecular representations.
 - Interactive web-based prediction interface.
 
-\<p>
-&#x20; \<a href="[https://github.com/AdhishMazumder/PPGBioPred-v1](https://github.com/AdhishMazumder/PPGBioPred-v1)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository" />
-&#x20; \</a>
-&#x20; \<a href="[https://doi.org/10.1007/s11030-025-11297-1](https://doi.org/10.1007/s11030-025-11297-1)">
-&#x20;   \<img src="[https://img.shields.io/badge/Publication-Molecular%20Diversity-087E8B?style=for-the-badge](https://img.shields.io/badge/Publication-Molecular%20Diversity-087E8B?style=for-the-badge)" alt="Molecular Diversity Publication" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/AdhishMazumder/PPGBioPred-v1">
+    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+  <a href="https://doi.org/10.1007/s11030-025-11297-1">
+    <img src="https://img.shields.io/badge/Publication-Molecular%20Diversity-087E8B?style=for-the-badge" alt="Molecular Diversity Publication">
+  </a>
+</p>
 
 ### 🧠 Brain-Derived Extracellular Vesicles: Bibliometric Analysis
 
