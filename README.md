@@ -93,7 +93,7 @@ PPGBioPred is a computational platform developed for predicting the bioactivity 
 - Computational analysis of molecular representations.
 - Interactive web-based prediction interface.
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/AdhishMazumder/PPGBioPred-v1">
     <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
   </a>
