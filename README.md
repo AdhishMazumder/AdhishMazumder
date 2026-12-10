@@ -1,4 +1,4 @@
-# 👨‍🔬 Dr. Adhish Mazumder, Ph.D.
+<h1 align="center">👨‍🔬 Dr. Adhish Mazumder, Ph.D.</h1>
 
 <h3 align="center">
   Molecular Biologist | Bioinformatician | Structural Biologist | Computational Biologist
@@ -9,7 +9,6 @@
   <img src="https://img.shields.io/badge/Research-Neuropsychiatry-087E8B?style=for-the-badge" alt="Neuropsychiatry">
   <img src="https://img.shields.io/badge/Expertise-Integrative%20Biology-287271?style=for-the-badge" alt="Integrative Biology">
 </p>
-
 
 ---
 
