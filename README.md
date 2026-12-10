@@ -22,7 +22,7 @@ At **Vellore Institute of Technology (VIT), Vellore**, my doctoral research inve
 
 My research expertise spans molecular and cellular biology, stem cell research, molecular pharmacology, cheminformatics, structural modelling, bioinformatics, machine learning and biomarker discovery. Beyond experimental and computational research, I contribute to peer-reviewed publications, scientific writing, funding proposals, collaborative projects and academic mentoring. I am particularly interested in developing *reproducible computational approaches and open-source scientific tools* to advance biomedical research.
 
-**Research Perspective:** Integrating experimental biology, molecular science and computational methods to elucidate disease mechanisms and explore therapeutic strategies.
+**Research Perspective:** *Integrating experimental biology, molecular science and computational methods to elucidate disease mechanisms and explore therapeutic strategies.*
 
 </div>
 
