@@ -1,7 +1,8 @@
 # 👨‍🔬 Dr. Adhish Mazumder, Ph.D.
 
-### Molecular Biologist | Bioinformatician | Structural Biologist | Computational Biologist
-
+<h3 align="center">
+  Molecular Biologist | Bioinformatician | Structural Biologist | Computational Biologist
+</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Research-Bone%20Biology-123B5D?style=for-the-badge" alt="Bone Biology">
