@@ -193,26 +193,28 @@ A multi-database bibliometric investigation exploring the development of brain-d
   <sub>10 publications across four consecutive publication years</sub>
 </p>
 
-### 🎓 Google Scholar Citation Metrics
+
+### 🎓 ResearchGate Metrics
 
 <p align="center">
-  <a href="https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google%20Scholar-View%20Profile-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar Profile">
+  <a href="https://www.researchgate.net/profile/Adhish-Mazumder-2">
+    <img src="https://img.shields.io/badge/ResearchGate-View%20Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate Profile">
   </a>
 </p>
 
-<!-- SCHOLAR_METRICS_START -->
+<!-- RESEARCHGATE_METRICS_START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Citations-Updating-0A7E8C?style=for-the-badge" alt="Total Citations">
-  <img src="https://img.shields.io/badge/h--index-Updating-2685C5?style=for-the-badge" alt="h-index">
-  <img src="https://img.shields.io/badge/i10--index-Updating-9665C5?style=for-the-badge" alt="i10-index">
-  <img src="https://img.shields.io/badge/2026%20Citations-Updating-168B83?style=for-the-badge" alt="Current-year citations">
+  <img src="https://img.shields.io/badge/ResearchGate%20Citations-240-123B5D?style=for-the-badge" alt="ResearchGate Citations: 240">
+  <img src="https://img.shields.io/badge/h--index-3-2685C5?style=for-the-badge" alt="h-index: 3">
+  <img src="https://img.shields.io/badge/Research%20Interest%20Score-140.2-9665C5?style=for-the-badge" alt="Research Interest Score: 140.2">
+  <img src="https://img.shields.io/badge/Reads-1558-168B83?style=for-the-badge" alt="Reads: 1558">
+  <img src="https://img.shields.io/badge/Recommendations-41-D99A32?style=for-the-badge" alt="Recommendations: 41">
 </p>
 
 <p align="center">
-  <sub>Metrics are updated automatically from Google Scholar. Initial update pending.</sub>
+  <sub>Source: ResearchGate | Snapshot: 10 December 2026</sub>
 </p>
-<!-- SCHOLAR_METRICS_END -->
+<!-- RESEARCHGATE_METRICS_END -->
 
 ### 📊 Journal Impact Metrics
 
