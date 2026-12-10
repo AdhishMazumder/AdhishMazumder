@@ -245,7 +245,7 @@ A multi-database bibliometric investigation exploring the development of brain-d
   <img src="https://img.shields.io/badge/Bibliometric%20Study-D99A32?style=flat-square" alt="Bibliometric Study">
 </p>
 
-**Author highlighting:** My name is shown in **bold**.
+###### **Author highlighting:** My name is shown in **bold**.
 
 ---
 
