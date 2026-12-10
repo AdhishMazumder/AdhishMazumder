@@ -236,15 +236,6 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 
 ## 📚 Publications
-
-### 🏷️ Publication Categories
-
-<p>
-  <img src="https://img.shields.io/badge/Research%20Article-2685C5?style=flat-square" alt="Research Article">
-  <img src="https://img.shields.io/badge/Review%20Article-9665C5?style=flat-square" alt="Review Article">
-  <img src="https://img.shields.io/badge/Bibliometric%20Study-D99A32?style=flat-square" alt="Bibliometric Study">
-</p>
-
 ###### **Author highlighting:** My name is shown in **bold**.
 
 ---
