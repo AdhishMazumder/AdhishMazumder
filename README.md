@@ -14,17 +14,21 @@
 
 ## 🧬 About Me
 
+<div align="justify">
+
 I am a molecular biologist and computational researcher with over five years of interdisciplinary research experience spanning molecular biology, cell biology, bioinformatics, structural biology and computational biology. My research focuses on investigating the molecular and cellular mechanisms underlying human diseases, with particular emphasis on **bone disorders and neuropsychiatric conditions**.
 
 I completed my doctoral research at **Vellore Institute of Technology (VIT), Vellore**, where I investigated the therapeutic potential of taurine and vitamin B12 in ameliorating homocysteine-induced osteoporotic conditions. This work integrated experimental investigations with molecular docking, structural modelling and computational approaches to explore disease-associated molecular mechanisms and potential therapeutic interventions.
 
-Subsequently, at the **PregaMind EV-Omics Laboratory, Postgraduate Institute of Medical Education and Research (PGIMER), Chandigarh**, I contributed to research investigating brain-derived extracellular vesicles in schizophrenia and their relationship with treatment response through a multi-omics approach. My research contributions also extend to transcriptomic and miRNA network analyses of neuropsychiatric disorders, including schizophrenia, major depressive disorder and bipolar disorder.
+Subsequently, at the **Postgraduate Institute of Medical Education and Research (PGIMER), Chandigarh**, I contributed to research investigating brain-derived extracellular vesicles in schizophrenia and their relationship with treatment response through a multi-omics approach. My research contributions also extend to transcriptomic and miRNA network analyses of neuropsychiatric disorders, including schizophrenia, major depressive disorder and bipolar disorder.
 
 My scientific approach combines experimental methodologies with computational and data-driven techniques. My areas of research and technical experience include molecular and cellular biology, stem cell research, cheminformatics, molecular pharmacology, structural modelling, bioinformatics, machine learning, biomarker discovery and integrative biological data analysis.
 
 In addition to research, I have contributed to peer-reviewed publications, scientific manuscript preparation, research funding proposals, collaborative projects and academic mentoring. I am particularly interested in developing reproducible computational methods and open-source scientific tools that facilitate biological discovery and improve the interpretation of complex biomedical datasets.
 
 **Research perspective:** Bridging experimental biology, molecular science and computational intelligence to understand disease mechanisms and investigate potential therapeutic strategies.
+
+</div>
 
 ---
 
