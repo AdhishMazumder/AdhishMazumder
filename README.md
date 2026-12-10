@@ -193,33 +193,26 @@ A multi-database bibliometric investigation exploring the development of brain-d
   <sub>10 publications across four consecutive publication years</sub>
 </p>
 
-
-### 🎓 Citation Metrics
-
-<table width="100%">
-  <tr>
-    <td align="center" width="25%">
-      <h2>Pending</h2>
-      <sub><b>Total Citations</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <h2>Pending</h2>
-      <sub><b>h-index</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <h2>Pending</h2>
-      <sub><b>i10-index</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <h2>Pending</h2>
-      <sub><b>Citations / Year</b></sub>
-    </td>
-  </tr>
-</table>
+### 🎓 Google Scholar Citation Metrics
 
 <p align="center">
-  <sub>Citation indicators will be updated using verified Google Scholar profile data.</sub>
+  <a href="https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google%20Scholar-View%20Profile-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar Profile">
+  </a>
 </p>
+
+<!-- SCHOLAR_METRICS_START -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Total%20Citations-Updating-0A7E8C?style=for-the-badge" alt="Total Citations">
+  <img src="https://img.shields.io/badge/h--index-Updating-2685C5?style=for-the-badge" alt="h-index">
+  <img src="https://img.shields.io/badge/i10--index-Updating-9665C5?style=for-the-badge" alt="i10-index">
+  <img src="https://img.shields.io/badge/2026%20Citations-Updating-168B83?style=for-the-badge" alt="Current-year citations">
+</p>
+
+<p align="center">
+  <sub>Metrics are updated automatically from Google Scholar. Initial update pending.</sub>
+</p>
+<!-- SCHOLAR_METRICS_END -->
 
 ---
 
