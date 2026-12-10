@@ -289,8 +289,6 @@ A multi-database bibliometric investigation exploring the development of brain-d
   <a href="https://doi.org/10.1016/j.compbiolchem.2024.108173"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
 
----
-
 **9.** **Adhish, M.** & Manjubala, I. (2023). An in-silico approach to the potential modulatory effect of taurine on sclerostin (SOST) and its probable role during osteoporosis. *Journal of Biomolecular Structure and Dynamics, 42*(17), 9002–9017.
 
 <p>
