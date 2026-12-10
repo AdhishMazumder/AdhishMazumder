@@ -164,8 +164,6 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ## 📚 Publications
 
-## 📚 Publications
-
 1. **Mazumder, A.**, Dey, S., Gupta, S. & Mitra, P. (2026). Markers and Enrichment Strategies for Brain-Derived Extracellular Vesicles: Current Evidence, Limitations and Future Directions. *Neuromolecular Medicine, 28*, 53. [DOI](https://doi.org/10.1007/s12017-026-08950-9)
 
 2. Dey, S., **Mazumder, A.** & Mitra, P. (2026). Blood-based biomarker discovery through integrative transcriptomic and miRNA network analyses in schizophrenia, major depressive disorder, and bipolar disorder. *Computational Biology and Chemistry, 124*(Pt 2), 109210. [DOI](https://doi.org/10.1016/j.compbiolchem.2026.109210)
@@ -190,14 +188,14 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ## 🌐 Academic and Professional Connections
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/AdhishMazumder](https://github.com/AdhishMazumder)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-AdhishMazumder-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-AdhishMazumder-181717?style=for-the-badge\&logo=github)" alt="GitHub" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/AdhishMazumder">
+    <img src="https://img.shields.io/badge/GitHub-AdhishMazumder-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Integrating molecular biology, computational science and data-driven approaches to advance biomedical research.\</i>
-\</p>
+<p align="center">
+  <i>Integrating molecular biology, computational science and data-driven approaches to advance biomedical research.</i>
+</p>
