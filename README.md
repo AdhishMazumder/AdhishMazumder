@@ -2,11 +2,13 @@
 
 ### Computational Biology | Bioinformatics | Molecular Biology | Scientific Computing
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Research-Computational%20Biology-123B5D?style=for-the-badge](https://img.shields.io/badge/Research-Computational%20Biology-123B5D?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Bioinformatics-087E8B?style=for-the-badge](https://img.shields.io/badge/Focus-Bioinformatics-087E8B?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Approach-Data--Driven%20Research-287271?style=for-the-badge](https://img.shields.io/badge/Approach-Data--Driven%20Research-287271?style=for-the-badge)" />
-\</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Research-Computational%20Biology-123B5D?style=for-the-badge" alt="Research: Computational Biology" />
+  <img src="https://img.shields.io/badge/Focus-Bioinformatics-087E8B?style=for-the-badge" alt="Focus: Bioinformatics" />
+  <img src="https://img.shields.io/badge/Approach-Data--Driven%20Research-287271?style=for-the-badge" alt="Approach: Data-Driven Research" />
+</p>
+
 
 ---
 
