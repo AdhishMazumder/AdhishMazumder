@@ -116,14 +116,10 @@ A multi-database bibliometric investigation exploring the development of brain-d
 - Keyword co-occurrence, thematic analysis and research hotspot identification.
 - Network visualisation and community detection.
 
-\<p>
-&#x20; \<a href="[https://github.com/AdhishMazumder/PGI-RV-02](https://github.com/AdhishMazumder/PGI-RV-02)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository" />
-&#x20; \</a>
-&#x20; \<a href="[https://doi.org/10.1007/s12021-026-09774-5](https://doi.org/10.1007/s12021-026-09774-5)">
-&#x20;   \<img src="[https://img.shields.io/badge/Publication-Neuroinformatics-087E8B?style=for-the-badge](https://img.shields.io/badge/Publication-Neuroinformatics-087E8B?style=for-the-badge)" alt="Neuroinformatics Publication" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  [![GitHub Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/AdhishMazumder/PGI-RV-02)
+  [![Neuroinformatics Publication](https://img.shields.io/badge/Publication-Neuroinformatics-087E8B?style=for-the-badge)](https://doi.org/10.1007/s12021-026-09774-5)
+</p>
 
 ---
 
