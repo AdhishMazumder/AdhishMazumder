@@ -168,7 +168,7 @@ A multi-database bibliometric investigation exploring the development of brain-d
 
 ### 🧠 Neuropsychiatry & Extracellular Vesicles
 
-**01 · 2026 · Research Article**
+**01 · 2026 · Review Article**
 
 **Mazumder, A.**, Dey, S., Gupta, S. & Mitra, P. (2026).  
 Markers and Enrichment Strategies for Brain-Derived Extracellular Vesicles: Current Evidence, Limitations and Future Directions.
@@ -203,7 +203,7 @@ Global Research Trends, Hotspots and Collaborative Networks in Brain-Derived Ext
 
 ### 🦴 Bone Biology & Molecular Pharmacology
 
-**04 · 2025 · Computational Research**
+**04 · 2025 · Research Article**
 
 **Adhish, M.** & Manjubala, I. (2025).  
 Exploring capsaicin as a multi-target agent for osteoporosis through computational insights.
@@ -214,7 +214,7 @@ Exploring capsaicin as a multi-target agent for osteoporosis through computation
 
 ---
 
-**05 · 2025 · Webserver Development**
+**05 · 2025 · Research Article**
 
 **Adhish, M.** & Manjubala, I. (2025).  
 PPGBioPred: A webserver for predicting the bioactivity of compounds against PPARγ involved in the negative regulation of the Wnt/β-catenin signaling pathway.
@@ -225,7 +225,7 @@ PPGBioPred: A webserver for predicting the bioactivity of compounds against PPAR
 
 ---
 
-**06 · 2024 · Tissue Engineering**
+**06 · 2024 · Review Article**
 
 Sanjeev, K., Guruprasad, M., Vikram, R., Priyadarshini, S., **Mazumder, A.**, Inderchand, M. (2024).  
 Uterine Biosynthesis through Tissue Engineering: An Overview of Current Methods and Status.
@@ -236,7 +236,7 @@ Uterine Biosynthesis through Tissue Engineering: An Overview of Current Methods 
 
 ---
 
-**07 · 2024 · Experimental & Computational Research**
+**07 · 2024 · Research Article**
 
 **Adhish, M.** & Manjubala, I. (2024).  
 Integrative in-silico and in-vitro analysis of taurine and vitamin B12 in modulating PPARγ and Wnt signaling in hyperhomocysteinemia-induced osteoporosis.
@@ -247,7 +247,7 @@ Integrative in-silico and in-vitro analysis of taurine and vitamin B12 in modula
 
 ---
 
-**08 · 2024 · Structural & Computational Biology**
+**08 · 2024 · Research Article**
 
 **Adhish, M.** & Manjubala, I. (2024).  
 Probing the effects of single point mutations in the GKWWRPS motif on the PNAIG motif within Loop 2 of sclerostin (SOST) using in-silico techniques.
@@ -258,9 +258,7 @@ Probing the effects of single point mutations in the GKWWRPS motif on the PNAIG 
 
 ---
 
-### 🧬 Molecular Biology & Disease Models
-
-**09 · 2023 · Computational Research**
+**09 · 2023 · Research Article**
 
 **Adhish, M.** & Manjubala, I. (2023).  
 An in-silico approach to the potential modulatory effect of taurine on sclerostin (SOST) and its probable role during osteoporosis.
