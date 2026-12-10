@@ -214,8 +214,6 @@ A multi-database bibliometric investigation exploring the development of brain-d
 </p>
 <!-- SCHOLAR_METRICS_END -->
 
----
-
 ## 📚 Publication Records
 ###### **Author highlighting:** My name is shown in **bold**.
 
@@ -244,8 +242,6 @@ A multi-database bibliometric investigation exploring the development of brain-d
   <img src="https://img.shields.io/badge/Bibliometric%20Study-D99A32?style=flat-square" alt="Bibliometric Study">
   <a href="https://doi.org/10.1007/s12021-026-09774-5"><img src="https://img.shields.io/badge/DOI-View%20Publication-0A7E8C?style=flat-square" alt="DOI"></a>
 </p>
-
----
 
 ### 🦴 Bone Biology & Molecular Pharmacology
 
