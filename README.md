@@ -225,7 +225,7 @@ A multi-database bibliometric investigation exploring the development of brain-d
 </p>
 
 <p align="center">
-  <sub>Provisional calculation based on 8 of 10 publications with verified JIF values. Latest available JIF edition: 2025.</sub>
+  <sub>Provisional calculation based on 9 of 10 publications with verified JIF values. Latest available JIF edition: 2025.</sub>
 </p>
 <!-- JIF_METRICS_END -->
 
